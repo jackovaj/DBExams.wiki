@@ -58,10 +58,7 @@ Sections:
 MOTIVATION OF COMPUTER SCIENCE LEARNING USING COLLABORATIVE SOFTWARE
 Possible sections
 1. Introduction, 2. Prior work, 3. Features of collaborative platform, 3. Software tools and courses analyzed
-- to compare minimum 2 software: Google Drive and GitHub or others
-- 2 or 3 courses taken into account (you with Databases; I with my course from the first semester, Computer Programming and programming languages).
-It is better we invite a third person to work in a team (if it is possible, from another country), for example a past colleague from WG 7 /ITICSE2015, Janet from UK or a colleague of your from other WG/Erasmus mobility etc.
-4. Experimental data, 5. Statistical (Data mining) analysis of educational results, 6. Conclusions
+- to compare minimum 2 software: Google Drive and GitHub or others - 2 or 3 courses taken into account (you with Databases; I with my course from the first semester, Computer Programming and programming languages). It is better we invite a third person to work in a team (if it is possible, from another country), for example a past colleague from WG 7 /ITICSE2015, Janet from UK or a colleague of your from other WG/Erasmus mobility etc. 4. Experimental data, 5. Statistical (Data mining) analysis of educational results, 6. Conclusions
 
 ...(Jana:) I think that sections offered by Livia (e-mail, 31 Oct2016) are more suitable for our 1st common paper (for ITiCSE 2017 or Informatics 2017). If you know someone who understand teaching databases and is native English speaker maybe it would be good to invite him to our team.
 
