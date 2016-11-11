@@ -6,10 +6,11 @@ Welcome to the DBExams wiki!
 * Ursula Fuller, Colin G. Johnson, Tuukka Ahoniemi, Diana Cukierman, Isidoro Hernán-Losada, Jana Jackova, Essi Lahtinen, Tracy L. Lewis, Donna McGee Thompson, Charles Riedesel, and Errol Thompson. 2007. Developing a computer science-specific learning taxonomy. In Working group reports on ITiCSE on Innovation and technology in computer science education (ITiCSE-WGR '07), Janet Carter and June Amillo (Eds.). ACM, New York, NY, USA, 152-170. DOI=http://dx.doi.org/10.1145/1345443.1345438 
 * Andreas Grillenberger and Torsten Brinda. 2012. eledSQL: a new web-based learning environment for teaching databases and SQL at secondary school level. In Proceedings of the 7th Workshop in Primary and Secondary Computing Education (WiPSCE '12). ACM, New York, NY, USA, 101-104. DOI=http://dx.doi.org/10.1145/2481449.2481474 
 
- 	p101-grillenberger.pdf 	Add files via upload 	8 minutes ago
-	p152-fuller.pdf 	Add files via upload 	8 minutes ago
-	p272-ahadi.pdf 	Add files via upload 	16 days ago
-	p401-ahadi.pdf 	Add files via upload 	a minute ago
+files in repository:
+* p101-grillenberger.pdf 	
+* p152-fuller.pdf 	
+* p272-ahadi.pdf 	
+* p401-ahadi.pdf 	
 
 11Nov2016 Livia sent: an example of test for SQL Oracle
 ---------------------------------------------
