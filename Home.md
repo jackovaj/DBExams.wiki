@@ -3,7 +3,7 @@ Welcome to the DBExams wiki!
 * Jana added: /Alireza Ahadi, Julia Prior, Vahid Behbood, and Raymond Lister. 2016. Students' **Semantic Mistakes in Writing Seven Different Types of SQL Queries.** In Proceedings of the 2016 ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE '16). ACM, New York, NY, USA, 272-277. DOI: http://dx.doi.org/10.1145/2899415.2899464
 /
 
-* 11Nov2016 Livia sent: an example of test for SQL Oracle
+11Nov2016 Livia sent: an example of test for SQL Oracle
 ---------------------------------------------
 
 e-mail (Livia, 18 Nov2016): we didn't establish the sections for paper
@@ -32,17 +32,17 @@ Sections:
 (based on marks obtained by my students few months ago and based on answers to questions adressed to yours students in this semester with Likert scale)
 - Conclusions and future works
 ...(Jana:)
-my first suggestion for title: International collaboration in teaching introductory database courses. 
-Sections: 
-- Introduction
-- Pedagogy about teaching introductory database courses. Integrating theory within practice...JANA
-- International framework / state of the art / prior work...LIVIA
-- Understanding Integrity Rules and Visualizing relashionships...LIVIA
-- Understanding SQL...JANA
-- Experimentation of a common guidelines for Database Systems Exams...LIVIA, JANA
-- Analyzing and some interpretation of preliminary results 
-(based on marks obtained by my students few months ago and based on answers to questions adressed to yours students in this semester with Likert scale)...LIVIA, JANA
-- Conclusions and future works
+my first suggestion for title: _International collaboration in teaching introductory database courses. _
+_Sections: _
+_- Introduction_
+_- Pedagogy about teaching introductory database courses. Integrating theory within practice...JANA_
+_- International framework / state of the art / prior work...LIVIA_
+_- Understanding Integrity Rules and Visualizing relashionships...LIVIA_
+_- Understanding SQL...JANA_
+_- Experimentation of a common guidelines for Database Systems Exams...LIVIA, JANA_
+_- Analyzing and some interpretation of preliminary results _
+_(based on marks obtained by my students few months ago and based on answers to questions adressed to yours students in this semester with Likert scale)...LIVIA, JANA_
+_- Conclusions and future works_
 
 
 
