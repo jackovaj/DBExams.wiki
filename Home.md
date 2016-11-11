@@ -33,7 +33,7 @@ Sections:
 - Conclusions and future works
 
 ...(Jana:)
-my first suggestion for title: _International collaboration in teaching introductory database courses.
+my first suggestion for title: **International collaboration in teaching introductory database courses.**
 Sections:
 - Introduction
 - Pedagogy about teaching introductory database courses. Integrating theory within practice...JANA
