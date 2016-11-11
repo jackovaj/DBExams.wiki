@@ -1,0 +1,17 @@
+Welcome to the DBExams wiki!
+
+* Jana added: /Alireza Ahadi, Julia Prior, Vahid Behbood, and Raymond Lister. 2016. Students' **Semantic Mistakes in Writing Seven Different Types of SQL Queries.** In Proceedings of the 2016 ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE '16). ACM, New York, NY, USA, 272-277. DOI: http://dx.doi.org/10.1145/2899415.2899464
+/
+
+* 11Nov2016 Livia sent: an example of test for SQL Oracle
+---------------------------------------------
+
+e-mail (Livia, 18 Nov): we didn't establish the sections for paper
+What experimental results did you find? For what sections? 
+...I will prepare my exams in accordance to Ahadi et al. paper and Livia's example of an SQL test
+
+I think it is late and we cannot finish a paper for ITICSE... maybe for your conference, at the Matej Bell University.
+...I would like to prepare a paper for ITiCSE about teaching databases and if it will not accept I would like to continue and the work on paper and to try  http://informatics.kpi.fei.tuke.sk/
+/for our conference in Banska Bystrica I plan to prepare something else - not about teaching databases/
+
+
